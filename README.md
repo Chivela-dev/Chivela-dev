@@ -1,4 +1,4 @@
-## Oiii eu sou o JOSÉ SANDRO, empreendedor e programador!
+## Olá eu sou o José Sandro, um empreendedor ambicioso!
 
 
 <div style="display: inline_block"><br>
@@ -9,6 +9,7 @@
   <img align="center" alt="Sandro-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
   <img align="center" alt="Sandro-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
   <img align="center" alt="Sandro-Csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
+   <img align="center" alt="Sandro-php" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg">
 </div>
   
   ##
