@@ -11,7 +11,7 @@ Transformo problemas reais em produtos digitais: do campo à fiscalidade, da esc
 |---|---|---|
 | **AgroValor** | Marketplace B2B contra o desperdício agrícola | Em desenvolvimento |
 | **Kubata** | Alojamento de curta duração em Angola | Em desenvolvimento |
-| **AGT Easy** ¹ | Apoio às obrigações fiscais | Em desenvolvimento |
+| **AGT Easy** | Apoio às obrigações fiscais | Em desenvolvimento |
 | **Kanzelo** | Finanças pessoais: registo e orçamento | Em desenvolvimento |
 | **EduGest** | Gestão escolar para Angola | Em desenvolvimento |
 
