@@ -1,5 +1,25 @@
-## Olá eu sou o José Sandro, um empreendedor ambicioso!
+# José Sandro Manuel Chivela
 
+**Gestor de Produto & Empreendedor · Luanda, Angola**
+
+Transformo problemas reais em produtos digitais: do campo à fiscalidade, da escola ao alojamento. Fundei todos os produtos abaixo.
+
+
+## Produtos
+
+| Produto | O que faz | Estado |
+|---|---|---|
+| **AgroValor** | Marketplace B2B contra o desperdício agrícola | Em desenvolvimento |
+| **Kubata** | Alojamento de curta duração em Angola | Em desenvolvimento |
+| **AGT Easy** ¹ | Apoio às obrigações fiscais | Em desenvolvimento |
+| **Kanzelo** | Finanças pessoais: registo e orçamento | Em desenvolvimento |
+| **EduGest** | Gestão escolar para Angola | Em desenvolvimento |
+
+¹ Projeto independente, sem ligação à AGT (Administração Geral Tributária).
+
+O código destes produtos é privado. Para uma demonstração, fala comigo.
+
+## Tecnologias
 
 <div style="display: inline_block"><br>
   <img align="center" alt="Sandro-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
@@ -11,11 +31,7 @@
   <img align="center" alt="Sandro-Csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
    <img align="center" alt="Sandro-php" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg">
 </div>
-  
-  ##
- 
-<div> 
-  <a href="https://instagram.com/___.sandro" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a> 
-  <a href = "mailto:sandrosvg1@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  
-</div>
+
+## Contacto
+
+[WhatsApp](https://wa.me/244954961769) · [E-mail](mailto:sandrochivela1@gmail.com) · [Instagram](https://instagram.com/___.sandro) · [YouTube](https://www.youtube.com/channel/UCDuOzQDpSH8C_lzJA67Qgdw)
